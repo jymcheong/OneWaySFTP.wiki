@@ -1,1 +1,3 @@
-Welcome to the OneWaySFTP wiki!
+## For Windows Client
+
+## For Linux Client
